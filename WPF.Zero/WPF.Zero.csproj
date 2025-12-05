@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Hello.png" />
+    <None Remove="Images\logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes" Version="5.2.1" />
+    <PackageReference Include="Prism.DryIoc" Version="8.1.97" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WPF.Bill\WPF.Bill.csproj" />
+    <ProjectReference Include="..\WPF.Core\WPF.Core.csproj" />
+    <ProjectReference Include="..\WPF.NoteBook\WPF.NoteBook.csproj" />
+    <ProjectReference Include="..\WPF.ToDo\WPF.ToDo.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Hello.png" />
+    <Resource Include="Images\logo.png" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,34 @@
+D:\CsharpDemo\WPFProject\WPF.Core\bin\Debug\net8.0-windows\WPF.Core.deps.json
+D:\CsharpDemo\WPFProject\WPF.Core\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.Core\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.csproj.AssemblyReference.cache
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.AssemblyInfoInputs.cache
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.AssemblyInfo.cs
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.csproj.CoreCompileInputs.cache
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\refint\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.pdb
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\ref\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core_MarkupCompile.cache
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core_MarkupCompile.lref
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\Controls\DataPager.baml
+D:\CsharpDemo\WPFProject\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.g.resources
+D:\C#\WPFProject (2)\WPF.Core\bin\Debug\net8.0-windows\WPF.Core.deps.json
+D:\C#\WPFProject (2)\WPF.Core\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\C#\WPFProject (2)\WPF.Core\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.csproj.AssemblyReference.cache
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core_MarkupCompile.cache
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core_MarkupCompile.lref
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\Controls\DataPager.baml
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.g.resources
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.AssemblyInfoInputs.cache
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.AssemblyInfo.cs
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.csproj.CoreCompileInputs.cache
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.dll
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\refint\WPF.Core.dll
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\WPF.Core.pdb
+D:\C#\WPFProject (2)\WPF.Core\obj\Debug\net8.0-windows\ref\WPF.Core.dll

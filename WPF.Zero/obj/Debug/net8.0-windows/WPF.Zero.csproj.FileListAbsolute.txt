@@ -1,0 +1,132 @@
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.exe
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.deps.json
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.runtimeconfig.json
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.pdb
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\DryIoc.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\Prism.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\Prism.DryIoc.Wpf.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\Prism.Wpf.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.csproj.AssemblyReference.cache
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\MainView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\App.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero_MarkupCompile.cache
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero_MarkupCompile.lref
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\MainView.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.g.resources
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.GeneratedMSBuildEditorConfig.editorconfig
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.AssemblyInfoInputs.cache
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.AssemblyInfo.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.csproj.CoreCompileInputs.cache
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.csproj.Up2Date
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\refint\WPF.Zero.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.pdb
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.genruntimeconfig.cache
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\ref\WPF.Zero.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\FreeSql.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\FreeSql.Provider.Sqlite.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\HandyControl.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Bill.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.NoteBook.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.ToDo.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Bill.pdb
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.NoteBook.pdb
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\WPF.ToDo.pdb
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\LoginView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\App.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\LoginView.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\RegisterView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\RegisterView.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\HelloWorldView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\HelloWorldView.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Assets\en-US.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Assets\zh-CN.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\DefaultDialogWindow.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\DefaultDialogWindow.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\AutoMapper.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\SettingView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\SettingView.baml
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\MsgView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Zero\obj\Debug\net8.0-windows\Views\MsgView.baml
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.exe
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.deps.json
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.runtimeconfig.json
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Zero.pdb
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\AutoMapper.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\DryIoc.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\FreeSql.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\FreeSql.Provider.Sqlite.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\HandyControl.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\Prism.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\Prism.DryIoc.Wpf.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\Prism.Wpf.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Bill.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.NoteBook.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.ToDo.dll
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Bill.pdb
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.NoteBook.pdb
+D:\C#\WPFProject (2)\WPF.Zero\bin\Debug\net8.0-windows\WPF.ToDo.pdb
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.csproj.AssemblyReference.cache
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Assets\en-US.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Assets\zh-CN.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\DefaultDialogWindow.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\HelloWorldView.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\LoginView.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\MainView.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\MsgView.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\RegisterView.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\SettingView.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\App.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero_MarkupCompile.cache
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero_MarkupCompile.lref
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\App.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\DefaultDialogWindow.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\HelloWorldView.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\LoginView.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\MainView.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\MsgView.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\RegisterView.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\Views\SettingView.baml
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.g.resources
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.AssemblyInfoInputs.cache
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.AssemblyInfo.cs
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.csproj.CoreCompileInputs.cache
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.csproj.Up2Date
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.dll
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\refint\WPF.Zero.dll
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.pdb
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\WPF.Zero.genruntimeconfig.cache
+D:\C#\WPFProject (2)\WPF.Zero\obj\Debug\net8.0-windows\ref\WPF.Zero.dll

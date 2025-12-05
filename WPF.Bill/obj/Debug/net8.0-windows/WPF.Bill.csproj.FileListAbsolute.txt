@@ -1,0 +1,44 @@
+D:\CsharpDemo\WPFProject\WPF.Bill\bin\Debug\net8.0-windows\WPF.Bill.deps.json
+D:\CsharpDemo\WPFProject\WPF.Bill\bin\Debug\net8.0-windows\WPF.Bill.dll
+D:\CsharpDemo\WPFProject\WPF.Bill\bin\Debug\net8.0-windows\WPF.Bill.pdb
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.csproj.AssemblyReference.cache
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.GeneratedMSBuildEditorConfig.editorconfig
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.AssemblyInfoInputs.cache
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.AssemblyInfo.cs
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.csproj.CoreCompileInputs.cache
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.dll
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\refint\WPF.Bill.dll
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.pdb
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\ref\WPF.Bill.dll
+D:\CsharpDemo\WPFProject\WPF.Bill\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.Bill\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\Views\BillView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill_MarkupCompile.cache
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill_MarkupCompile.lref
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\Views\BillView.baml
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.g.resources
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.csproj.Up2Date
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\Views\CreateBillView.g.cs
+D:\CsharpDemo\WPFProject\WPF.Bill\obj\Debug\net8.0-windows\Views\CreateBillView.baml
+D:\C#\WPFProject (2)\WPF.Bill\bin\Debug\net8.0-windows\WPF.Bill.deps.json
+D:\C#\WPFProject (2)\WPF.Bill\bin\Debug\net8.0-windows\WPF.Bill.dll
+D:\C#\WPFProject (2)\WPF.Bill\bin\Debug\net8.0-windows\WPF.Bill.pdb
+D:\C#\WPFProject (2)\WPF.Bill\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\C#\WPFProject (2)\WPF.Bill\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.csproj.AssemblyReference.cache
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\Views\BillView.baml
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\Views\BillView.g.cs
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\Views\CreateBillView.g.cs
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill_MarkupCompile.cache
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill_MarkupCompile.lref
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\Views\CreateBillView.baml
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.g.resources
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.AssemblyInfoInputs.cache
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.AssemblyInfo.cs
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.csproj.CoreCompileInputs.cache
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.csproj.Up2Date
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.dll
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\refint\WPF.Bill.dll
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\WPF.Bill.pdb
+D:\C#\WPFProject (2)\WPF.Bill\obj\Debug\net8.0-windows\ref\WPF.Bill.dll

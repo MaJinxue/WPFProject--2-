@@ -1,0 +1,44 @@
+D:\CsharpDemo\WPFProject\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.NoteBook.deps.json
+D:\CsharpDemo\WPFProject\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.NoteBook.dll
+D:\CsharpDemo\WPFProject\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.NoteBook.pdb
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.csproj.AssemblyReference.cache
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.GeneratedMSBuildEditorConfig.editorconfig
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.AssemblyInfoInputs.cache
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.AssemblyInfo.cs
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.csproj.CoreCompileInputs.cache
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.dll
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\refint\WPF.NoteBook.dll
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.pdb
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\ref\WPF.NoteBook.dll
+D:\CsharpDemo\WPFProject\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\Views\NoteBookView.g.cs
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook_MarkupCompile.cache
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook_MarkupCompile.lref
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\Views\NoteBookView.baml
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.g.resources
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.Note.766D59C9.Up2Date
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\Views\CreateNoteBookView.baml
+D:\CsharpDemo\WPFProject\WPF.NoteBook\obj\Debug\net8.0-windows\Views\CreateNoteBookView.g.cs
+D:\C#\WPFProject (2)\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.NoteBook.deps.json
+D:\C#\WPFProject (2)\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.NoteBook.dll
+D:\C#\WPFProject (2)\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.NoteBook.pdb
+D:\C#\WPFProject (2)\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\C#\WPFProject (2)\WPF.NoteBook\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.csproj.AssemblyReference.cache
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\Views\NoteBookView.baml
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\Views\CreateNoteBookView.g.cs
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\Views\NoteBookView.g.cs
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook_MarkupCompile.cache
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook_MarkupCompile.lref
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\Views\CreateNoteBookView.baml
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.g.resources
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.AssemblyInfoInputs.cache
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.AssemblyInfo.cs
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.csproj.CoreCompileInputs.cache
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.Note.766D59C9.Up2Date
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.dll
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\refint\WPF.NoteBook.dll
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\WPF.NoteBook.pdb
+D:\C#\WPFProject (2)\WPF.NoteBook\obj\Debug\net8.0-windows\ref\WPF.NoteBook.dll

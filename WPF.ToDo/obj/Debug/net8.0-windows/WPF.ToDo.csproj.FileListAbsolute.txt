@@ -1,0 +1,46 @@
+D:\CsharpDemo\WPFProject\WPF.ToDo\bin\Debug\net8.0-windows\WPF.ToDo.deps.json
+D:\CsharpDemo\WPFProject\WPF.ToDo\bin\Debug\net8.0-windows\WPF.ToDo.dll
+D:\CsharpDemo\WPFProject\WPF.ToDo\bin\Debug\net8.0-windows\WPF.ToDo.pdb
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.csproj.AssemblyReference.cache
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.GeneratedMSBuildEditorConfig.editorconfig
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.AssemblyInfoInputs.cache
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.AssemblyInfo.cs
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.csproj.CoreCompileInputs.cache
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.dll
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\refint\WPF.ToDo.dll
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.pdb
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\ref\WPF.ToDo.dll
+D:\CsharpDemo\WPFProject\WPF.ToDo\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\CsharpDemo\WPFProject\WPF.ToDo\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\Views\ToDoView.g.cs
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo_MarkupCompile.cache
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo_MarkupCompile.lref
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\Views\ToDoView.baml
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.g.resources
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.csproj.Up2Date
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\Views\CreateToDoView.g.cs
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\Views\CreateToDoView.baml
+D:\CsharpDemo\WPFProject\WPF.ToDo\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\C#\WPFProject (2)\WPF.ToDo\bin\Debug\net8.0-windows\WPF.ToDo.deps.json
+D:\C#\WPFProject (2)\WPF.ToDo\bin\Debug\net8.0-windows\WPF.ToDo.dll
+D:\C#\WPFProject (2)\WPF.ToDo\bin\Debug\net8.0-windows\WPF.ToDo.pdb
+D:\C#\WPFProject (2)\WPF.ToDo\bin\Debug\net8.0-windows\WPF.Core.dll
+D:\C#\WPFProject (2)\WPF.ToDo\bin\Debug\net8.0-windows\WPF.Core.pdb
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.csproj.AssemblyReference.cache
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\Views\CreateToDoView.g.cs
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\Views\ToDoView.g.cs
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo_MarkupCompile.cache
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo_MarkupCompile.lref
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\Views\CreateToDoView.baml
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\Views\ToDoView.baml
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.g.resources
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.AssemblyInfoInputs.cache
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.AssemblyInfo.cs
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.csproj.CoreCompileInputs.cache
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.csproj.Up2Date
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.dll
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\refint\WPF.ToDo.dll
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\WPF.ToDo.pdb
+D:\C#\WPFProject (2)\WPF.ToDo\obj\Debug\net8.0-windows\ref\WPF.ToDo.dll
